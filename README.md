@@ -2,7 +2,7 @@
 
 I build self-hosted infrastructure: Linux servers, Docker stacks, and the Python that moves messy data into them. I'm looking for DevOps, cloud or infrastructure work in Chennai or remote.
 
-[Portfolio](http://shiroyaksha.me) · [Email](mailto:sudharsanmythili@gmail.com)
+[Portfolio](http://shiroyaksha.me) · [LinkedIn](https://www.linkedin.com/in/sudharsan-b-a115a832b) · [Email](mailto:sudharsanmythili@gmail.com)
 
 ## An IT platform built from a bare server
 
