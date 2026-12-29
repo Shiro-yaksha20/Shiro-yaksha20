@@ -125,7 +125,7 @@ def fork(data):
     n, gap = len(lanes), 156 / max(1, len(lanes))
     b = f'<rect width="{W}" height="{H}" fill="{PALE}"/>' + kanji('叉', 18, 172, 170, ink)
     b += text('fork', 206, 164, 44, ink, 'mincho')
-    b += para(f'{len(data)} public projects, each branching off the day I started it.', x0, 220, W - 2 * x0, 19, ink)
+    b += para(f'{len(data)} projects, each branching off the day I started it.', x0, 220, W - 2 * x0, 19, ink)
     b += f'<path class="l" pathLength="1" d="M{x0} {base}H{W - x0}" stroke="{ink}" stroke-width="2.5" fill="none"/>'
     for i, (name, ts) in enumerate(lanes):
         y = base - (n - i) * gap
@@ -142,7 +142,7 @@ def fork(data):
         else:
             b += text(name, a + 4, y - 10, 15, ink)
     b += text(start.strftime('%b %Y'), x0, base + 26, 15, soft) + text('now', W - x0, base + 26, 15, soft, anchor=1)
-    save('fork.svg', W, H, f'Fork: {len(data)} public projects, ' + ', '.join(k for k, _ in lanes), b,
+    save('fork.svg', W, H, f'Fork: {len(data)} projects, ' + ', '.join(k for k, _ in lanes), b,
          '.l{stroke-dasharray:1;animation:draw 1s both ease-out}.d{animation:show .4s both}@keyframes draw{from{stroke-dashoffset:1}}@keyframes show{from{opacity:0}}')
 
 
@@ -193,7 +193,7 @@ def main():
         sys.exit('No commits returned, keeping the current images')
     OUT.mkdir(exist_ok=True)
     night(data)
-    fork(data)
+    fork({k: v for k, v in data.items() if k in NAMES.values()})
     fade = '@keyframes show{from{opacity:0}}'
     card('billing', 'Billing Management System', 'GST bills, PDF receipts and WhatsApp delivery, in use at a salon.', 'Python, PyQt6, SQLAlchemy', pic_billing, '.t{animation:show .4s both}' + fade)
     card('labels', 'Asset Label Generator', 'A spreadsheet in, printable QR labels out. Nothing leaves the browser.', 'JavaScript', pic_label)

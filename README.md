@@ -4,7 +4,7 @@ I'm Sudharsan B, an infrastructure engineer in Chennai. I build self-hosted syst
 
 [Portfolio](http://shiroyaksha.me) · [LinkedIn](https://www.linkedin.com/in/sudharsan-b-a115a832b) · [Email](mailto:sudharsanmythili@gmail.com)
 
-<p><img src="./assets/night.svg" width="417" alt="夜, night. A chart of my public commits by hour, noon to noon in Chennai time."> <img src="./assets/fork.svg" width="417" alt="叉, fork. A branch for each public project, starting on the day of its first commit."></p>
+<p><img src="./assets/night.svg" width="417" alt="夜, night. A chart of my public commits by hour, noon to noon in Chennai time."> <img src="./assets/fork.svg" width="417" alt="叉, fork. A branch for each project, starting on the day of its first commit."></p>
 
 夜叉 is Yaksha. Read one character at a time, it says night, then fork. Both pictures redraw themselves every day from my public commits.
 
