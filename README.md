@@ -1,8 +1,12 @@
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Shiro Yaksha. Sudharsan B, infrastructure engineer, Chennai." width="100%"></picture></p>
+# Shiro Yaksha
 
-I build self-hosted infrastructure: Linux servers, Docker stacks, and the Python that moves messy data into them. I'm looking for DevOps, cloud or infrastructure work in Chennai or remote.
+I'm Sudharsan B, an infrastructure engineer in Chennai. I build self-hosted systems: Linux servers, Docker stacks, and the Python that moves messy data into them. I'm looking for DevOps, cloud or infrastructure work in Chennai or remote.
 
 [Portfolio](http://shiroyaksha.me) · [LinkedIn](https://www.linkedin.com/in/sudharsan-b-a115a832b) · [Email](mailto:sudharsanmythili@gmail.com)
+
+<p><img src="./assets/night.svg" width="417" alt="夜, night. A chart of my public commits by hour, noon to noon in Chennai time."> <img src="./assets/fork.svg" width="417" alt="叉, fork. A branch for each public project, starting on the day of its first commit."></p>
+
+夜叉 is Yaksha. Read one character at a time, it says night, then fork. Both pictures redraw themselves every day from my public commits.
 
 ## An IT platform built from a bare server
 
@@ -20,10 +24,10 @@ The client's name and code are private, but I'm happy to talk through the design
 
 ## Projects
 
-- **[Billing Management System](https://github.com/Shiro-yaksha20/Billing-Management-System):** desktop billing app used by a live client. GST, PDF receipts, WhatsApp delivery and encrypted backups, with 354 tests and CI. Python, PyQt6, SQLAlchemy.
-- **[IT Asset Tracking System](https://github.com/Shiro-yaksha20/It-Asset-Tracking-System):** seven Google Forms feeding one sheet, with full change and repair history. Google Apps Script.
-- **[Asset Label Generator](https://github.com/Shiro-yaksha20/Asset-Label-Generator):** turns a CSV or Excel list into printable QR label sheets, entirely in the browser. JavaScript.
-- **[SystemCleaner](https://github.com/Shiro-yaksha20/system-cleaner):** Windows disk cleanup, hardware monitoring and an uninstaller that finds leftovers. C#, .NET 9, WPF.
+<p><a href="https://github.com/Shiro-yaksha20/Billing-Management-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/billing-dark.svg"><img src="./assets/billing-light.svg" width="417" alt="Billing Management System: GST bills, PDF receipts and WhatsApp delivery, in use at a salon. 354 tests. Python, PyQt6, SQLAlchemy."></picture></a> <a href="https://github.com/Shiro-yaksha20/Asset-Label-Generator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels-dark.svg"><img src="./assets/labels-light.svg" width="417" alt="Asset Label Generator: a spreadsheet in, printable QR labels out, all in the browser. JavaScript."></picture></a></p>
+<p><a href="https://github.com/Shiro-yaksha20/It-Asset-Tracking-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tracking-dark.svg"><img src="./assets/tracking-light.svg" width="417" alt="IT Asset Tracking System: seven Google Forms feed one sheet, with full change history. Google Apps Script."></picture></a> <a href="https://github.com/Shiro-yaksha20/system-cleaner"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cleaner-dark.svg"><img src="./assets/cleaner-light.svg" width="417" alt="SystemCleaner: clears disk space on Windows and finds what uninstallers leave. C#, .NET 9, WPF."></picture></a></p>
+
+The label in the second card is real: scan it and it opens that project.
 
 ## Tools
 
