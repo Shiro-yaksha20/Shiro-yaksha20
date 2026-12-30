@@ -155,7 +155,7 @@ def card(slug, title, what, stack, picture, css=''):
 
 
 def pic_billing(a, c, ink, bg):
-    return ''.join(f'<rect class="t" style="animation-delay:{i % 59 * .012:.2f}s" x="{28 + i % 59 * 6.14:.1f}" y="{40 + i // 59 * 17}" width="4" height="12" fill="{a}"/>' for i in range(354)) + text('354 tests, one mark each', 28, 166, 15, ink)
+    return ''.join(f'<rect class="t" style="animation-delay:{i % 72 * .01:.2f}s" x="{28 + i % 72 * 5.03:.1f}" y="{40 + i // 72 * 17}" width="3.3" height="12" fill="{a}"/>' for i in range(432)) + text('432 tests, one mark each', 28, 166, 15, ink)
 
 
 def pic_tracking(a, c, ink, bg):
@@ -194,11 +194,15 @@ def main():
     OUT.mkdir(exist_ok=True)
     night(data)
     fork({k: v for k, v in data.items() if k in NAMES.values()})
+    cards()
+
+
+def cards():
     fade = '@keyframes show{from{opacity:0}}'
     card('billing', 'Billing Management System', 'GST bills, PDF receipts and WhatsApp delivery, in use at a salon.', 'Python, PyQt6, SQLAlchemy', pic_billing, '.t{animation:show .4s both}' + fade)
     card('labels', 'Asset Label Generator', 'A spreadsheet in, printable QR labels out. Nothing leaves the browser.', 'JavaScript', pic_label)
     card('tracking', 'IT Asset Tracking System', 'Seven Google Forms feed one sheet, with full change history.', 'Google Apps Script', pic_tracking, '.l{stroke-dasharray:1;animation:draw 1s both ease-out}@keyframes draw{from{stroke-dashoffset:1}}')
-    card('cleaner', 'SystemCleaner', 'Clears disk space on Windows and finds what uninstallers leave.', 'C#, .NET 9, WPF', pic_cleaner, '.j{animation:gone 1.2s .8s both ease-in}@keyframes gone{from{opacity:.55}to{opacity:0}}')
+    card('cleaner', 'SystemCleaner', 'Clears disk space on Windows and finds what uninstallers leave.', 'C#, .NET 10, WPF', pic_cleaner, '.j{animation:gone 1.2s .8s both ease-in}@keyframes gone{from{opacity:.55}to{opacity:0}}')
 
 
 if __name__ == '__main__':
