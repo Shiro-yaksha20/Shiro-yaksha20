@@ -1,6 +1,6 @@
 # Shiro Yaksha
 
-I'm Sudharsan B, an infrastructure engineer in Chennai. I build self-hosted systems: Linux servers, Docker stacks, and the Python that moves messy data into them. I'm looking for DevOps, cloud or infrastructure work in Chennai or remote.
+I'm Sudharsan B, an infrastructure engineer in Chennai. I build self-hosted systems: Linux servers, Docker stacks, and the Python that moves messy data into them. I'm looking for DevOps, Linux server or networking work, remote or in Chennai.
 
 [Portfolio](https://shiroyaksha.me) · [LinkedIn](https://www.linkedin.com/in/sudharsan-b-a115a832b) · [Email](mailto:sudharsanmythili@gmail.com)
 
